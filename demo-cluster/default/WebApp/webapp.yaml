@@ -17,7 +17,7 @@ spec:
     maxReplicas: 10
     minReplicas: 1
   fqdn: sdfdsfsd
-  image: fsdfsdfsdf
-  port: 78
+  image: docker.io/library/nginx:latest
+  port: 80
   crossplane:
     compositionUpdatePolicy: Automatic
