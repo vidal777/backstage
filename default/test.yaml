@@ -1,0 +1,16 @@
+apiVersion: example.crossplane.io/v1
+kind: App
+metadata:
+  annotations:
+    terasky.backstage.io/source-info: >-
+      {"pushToGit":true,"gitBranch":"main","gitRepo":"github.com?owner=vidal777&repo=backstage","gitLayout":"namespace-scoped","basePath":"default"}
+    terasky.backstage.io/add-to-catalog: 'true'
+    terasky.backstage.io/owner: group:default/guests
+    terasky.backstage.io/system: default
+    terasky.backstage.io/source-file-url: https://github.com/vidal777/backstage/blob/main/temp/default/App/test.yaml
+  name: test
+  namespace: default
+spec:
+  image: nginx
+  crossplane:
+    compositionUpdatePolicy: Automatic
