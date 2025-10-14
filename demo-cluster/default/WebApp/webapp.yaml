@@ -1,0 +1,23 @@
+apiVersion: example.crossplane.io/v1
+kind: WebApp
+metadata:
+  annotations:
+    terasky.backstage.io/source-info: >-
+      {"pushToGit":true,"gitBranch":"main","gitRepo":"github.com?owner=vidal777&repo=backstage","gitLayout":"cluster-scoped","basePath":"demo-cluster/default/WebApp"}
+    terasky.backstage.io/add-to-catalog: 'true'
+    terasky.backstage.io/owner: group:default/guests
+    terasky.backstage.io/system: default
+    terasky.backstage.io/source-file-url: >-
+      https://github.com/vidal777/backstage/blob/main/demo-cluster/default/WebApp/webapp.yaml
+  name: webapp
+  namespace: default
+spec:
+  scaling:
+    enabled: true
+    maxReplicas: 10
+    minReplicas: 1
+  fqdn: sdfdsfsd
+  image: fsdfsdfsdf
+  port: 78
+  crossplane:
+    compositionUpdatePolicy: Automatic
