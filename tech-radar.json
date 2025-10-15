@@ -85,6 +85,27 @@
       {
         "timeline": [
           {
+            "moved": 0,
+            "ringId": "assess",
+            "date": "2024-01-01T00:00:00.000Z",
+            "description": "Rust is being evaluated for high-performance systems programming - promising but learning curve is steep"
+          }
+        ],
+        "key": "rust",
+        "id": "rust",
+        "title": "Rust",
+        "quadrant": "languages",
+        "links": [
+          {
+            "url": "https://www.rust-lang.org/",
+            "title": "Learn more"
+          }
+        ],
+        "description": "Rust is a systems programming language focused on safety, speed, and concurrency. Being assessed for performance-critical applications."
+      },
+      {
+        "timeline": [
+          {
             "moved": 1,
             "ringId": "adopt",
             "date": "2020-08-06T00:00:00.000Z",
@@ -120,6 +141,69 @@
         "id": "react",
         "title": "React",
         "quadrant": "frameworks"
+      },
+      {
+        "timeline": [
+          {
+            "moved": 0,
+            "ringId": "adopt",
+            "date": "2024-01-01T00:00:00.000Z",
+            "description": "GitHub Copilot is an AI-powered code completion tool that helps developers write code faster and more efficiently"
+          }
+        ],
+        "key": "github-copilot",
+        "id": "github-copilot",
+        "title": "GitHub Copilot",
+        "quadrant": "frameworks",
+        "links": [
+          {
+            "url": "https://github.com/features/copilot",
+            "title": "Learn more"
+          }
+        ],
+        "description": "GitHub Copilot is an AI pair programmer that suggests code and entire functions in real-time, right from your editor. It helps you write code faster and discover new approaches to problems."
+      },
+      {
+        "timeline": [
+          {
+            "moved": 0,
+            "ringId": "assess",
+            "date": "2024-01-01T00:00:00.000Z",
+            "description": "Vue.js is being evaluated as an alternative to React for certain projects - good ecosystem but team expertise is limited"
+          }
+        ],
+        "key": "vuejs",
+        "id": "vuejs",
+        "title": "Vue.js",
+        "quadrant": "frameworks",
+        "links": [
+          {
+            "url": "https://vuejs.org/",
+            "title": "Learn more"
+          }
+        ],
+        "description": "Vue.js is a progressive JavaScript framework for building user interfaces. Being assessed as an alternative to React for specific use cases."
+      },
+      {
+        "timeline": [
+          {
+            "moved": 0,
+            "ringId": "hold",
+            "date": "2024-01-01T00:00:00.000Z",
+            "description": "Angular is being phased out - too complex for our needs, React is preferred"
+          }
+        ],
+        "key": "angular",
+        "id": "angular",
+        "title": "Angular",
+        "quadrant": "frameworks",
+        "links": [
+          {
+            "url": "https://angular.io/",
+            "title": "Learn more"
+          }
+        ],
+        "description": "Angular is a platform and framework for building single-page client applications. Being phased out in favor of React due to complexity and team preferences."
       },
       {
         "timeline": [
@@ -175,6 +259,69 @@
       {
         "timeline": [
           {
+            "moved": 0,
+            "ringId": "adopt",
+            "date": "2024-01-01T00:00:00.000Z",
+            "description": "Snyk is a developer-first security platform that helps find and fix vulnerabilities in code, dependencies, containers, and infrastructure"
+          }
+        ],
+        "key": "snyk",
+        "id": "snyk",
+        "title": "Snyk",
+        "quadrant": "process",
+        "links": [
+          {
+            "url": "https://snyk.io/",
+            "title": "Learn more"
+          }
+        ],
+        "description": "Snyk is a comprehensive security platform that integrates into the development workflow to identify and remediate vulnerabilities in code, open source dependencies, containers, and infrastructure as code."
+      },
+      {
+        "timeline": [
+          {
+            "moved": 0,
+            "ringId": "adopt",
+            "date": "2024-01-01T00:00:00.000Z",
+            "description": "SonarQube is a leading code quality and security analysis platform that helps maintain clean code"
+          }
+        ],
+        "key": "sonarqube",
+        "id": "sonarqube",
+        "title": "SonarQube",
+        "quadrant": "process",
+        "links": [
+          {
+            "url": "https://www.sonarqube.org/",
+            "title": "Learn more"
+          }
+        ],
+        "description": "SonarQube is a code quality and security analysis platform that continuously inspects code quality, detects bugs, vulnerabilities, and code smells across multiple programming languages."
+      },
+      {
+        "timeline": [
+          {
+            "moved": 0,
+            "ringId": "adopt",
+            "date": "2024-01-01T00:00:00.000Z",
+            "description": "JFrog Artifactory is the universal repository manager for all major package formats and build tools"
+          }
+        ],
+        "key": "jfrog",
+        "id": "jfrog",
+        "title": "JFrog Artifactory",
+        "quadrant": "process",
+        "links": [
+          {
+            "url": "https://jfrog.com/artifactory/",
+            "title": "Learn more"
+          }
+        ],
+        "description": "JFrog Artifactory is a universal repository manager that supports all major package formats and build tools, providing a single source of truth for all binary artifacts."
+      },
+      {
+        "timeline": [
+          {
             "ringId": "adopt",
             "date": "2020-08-06T00:00:00.000Z",
             "description": "long description"
@@ -221,9 +368,9 @@
         "timeline": [
           {
             "moved": 0,
-            "ringId": "adopt",
+            "ringId": "trial",
             "date": "2024-01-01T00:00:00.000Z",
-            "description": "Backstage is Spotify's open-source platform for building developer portals and internal developer platforms"
+            "description": "Backstage is being trialed as our developer portal solution - promising but needs more evaluation"
           }
         ],
         "key": "backstage",
@@ -236,7 +383,7 @@
             "title": "Learn more"
           }
         ],
-        "description": "Backstage is an open platform for building developer portals. It provides a unified interface for managing software components, services, and infrastructure."
+        "description": "Backstage is an open platform for building developer portals. Currently being trialed to evaluate its effectiveness for our developer experience initiatives."
       },
       {
         "timeline": [
@@ -279,6 +426,48 @@
           }
         ],
         "description": "Kubernetes is an open-source container orchestration platform that automates the deployment, scaling, and management of containerized applications."
+      },
+      {
+        "timeline": [
+          {
+            "moved": 0,
+            "ringId": "assess",
+            "date": "2024-01-01T00:00:00.000Z",
+            "description": "Docker Swarm is being evaluated as a simpler alternative to Kubernetes for smaller deployments"
+          }
+        ],
+        "key": "docker-swarm",
+        "id": "docker-swarm",
+        "title": "Docker Swarm",
+        "quadrant": "infrastructure",
+        "links": [
+          {
+            "url": "https://docs.docker.com/engine/swarm/",
+            "title": "Learn more"
+          }
+        ],
+        "description": "Docker Swarm is Docker's native clustering and orchestration solution. Being assessed for simpler container orchestration needs."
+      },
+      {
+        "timeline": [
+          {
+            "moved": 0,
+            "ringId": "hold",
+            "date": "2024-01-01T00:00:00.000Z",
+            "description": "VMware vSphere is being phased out in favor of cloud-native solutions"
+          }
+        ],
+        "key": "vmware-vsphere",
+        "id": "vmware-vsphere",
+        "title": "VMware vSphere",
+        "quadrant": "infrastructure",
+        "links": [
+          {
+            "url": "https://www.vmware.com/products/vsphere.html",
+            "title": "Learn more"
+          }
+        ],
+        "description": "VMware vSphere is a virtualization platform for building cloud infrastructures. Being phased out in favor of cloud-native and container-based solutions."
       }
     ],
     "quadrants": [
