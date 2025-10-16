@@ -1,0 +1,21 @@
+apiVersion: local.crossplane.io/v1alpha1
+kind: XBucket
+metadata:
+  annotations:
+    terasky.backstage.io/source-info: >-
+      {"pushToGit":true,"gitBranch":"main","gitRepo":"github.com?owner=vidal777&repo=backstage","gitLayout":"cluster-scoped","basePath":"demo-cluster/localstack/XBucket"}
+    terasky.backstage.io/add-to-catalog: 'true'
+    terasky.backstage.io/owner: group:default/devops-team
+    terasky.backstage.io/system: localstack
+    terasky.backstage.io/source-file-url: >-
+      https://github.com/vidal777/backstage/blob/main/demo-cluster/localstack/XBucket/raulbucket.yaml
+  name: raulbucket
+  namespace: localstack
+spec:
+  parameters:
+    publicReadAccess: true
+    versioning: true
+    bucketName: raul
+    region: us-east-1
+  crossplane:
+    compositionUpdatePolicy: Automatic
